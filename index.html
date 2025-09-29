@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kita Wilde Spatzen</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Header -->
+  <header class="bg-green-600 text-white shadow-md">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold">Kita Wilde Spatzen</h1>
+      <nav class="space-x-6">
+        <a href="#about" class="hover:underline">Über uns</a>
+        <a href="#angebot" class="hover:underline">Angebot</a>
+        <a href="#team" class="hover:underline">Team</a>
+        <a href="#kontakt" class="hover:underline">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-green-100 py-16 text-center">
+    <h2 class="text-4xl font-extrabold mb-4">Willkommen bei den Wilden Spatzen</h2>
+    <p class="text-lg mb-6">Ein Ort zum Spielen, Lernen und Wachsen</p>
+    <a href="#kontakt" class="bg-green-600 text-white px-6 py-3 rounded-xl shadow hover:bg-green-700">Jetzt anmelden</a>
+  </section>
+
+  <!-- Über uns -->
+  <section id="about" class="py-16 container mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-8">Über uns</h3>
+    <p class="text-center max-w-3xl mx-auto">
+      Die Kita Wilde Spatzen ist ein liebevoller Ort für Kinder von 1–6 Jahren.
+      Wir legen Wert auf individuelle Förderung, Naturerfahrungen und gemeinsames Entdecken.
+    </p>
+  </section>
+
+  <!-- Angebot -->
+  <section id="angebot" class="bg-white py-16">
+    <div class="container mx-auto px-4">
+      <h3 class="text-3xl font-bold text-center mb-8">Unser Angebot</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-6 bg-green-50 rounded-2xl shadow">
+          <h4 class="text-xl font-semibold mb-2">Naturpädagogik</h4>
+          <p>Wir verbringen täglich Zeit draußen, lernen Pflanzen und Tiere kennen und entdecken unsere Umwelt.</p>
+        </div>
+        <div class="p-6 bg-green-50 rounded-2xl shadow">
+          <h4 class="text-xl font-semibold mb-2">Kreativität</h4>
+          <p>Malen, Basteln, Singen und Theater – wir fördern die kreative Seite jedes Kindes.</p>
+        </div>
+        <div class="p-6 bg-green-50 rounded-2xl shadow">
+          <h4 class="text-xl font-semibold mb-2">Individuelle Förderung</h4>
+          <p>Jedes Kind ist einzigartig. Wir begleiten es in seiner persönlichen Entwicklung.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section id="team" class="py-16 container mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-8">Unser Team</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="text-center">
+        <img src="https://via.placeholder.com/150" alt="Erzieherin 1" class="mx-auto rounded-full mb-4">
+        <h4 class="text-xl font-semibold">Anna Müller</h4>
+        <p>Leiterin</p>
+      </div>
+      <div class="text-center">
+        <img src="https://via.placeholder.com/150" alt="Erzieherin 2" class="mx-auto rounded-full mb-4">
+        <h4 class="text-xl font-semibold">Max Schneider</h4>
+        <p>Erzieher</p>
+      </div>
+      <div class="text-center">
+        <img src="https://via.placeholder.com/150" alt="Erzieherin 3" class="mx-auto rounded-full mb-4">
+        <h4 class="text-xl font-semibold">Lisa Becker</h4>
+        <p>Erzieherin</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section id="kontakt" class="bg-green-100 py-16">
+    <div class="container mx-auto px-4">
+      <h3 class="text-3xl font-bold text-center mb-8">Kontakt</h3>
+      <div class="grid md:grid-cols-2 gap-8">
+        <form class="bg-white p-6 rounded-2xl shadow">
+          <div class="mb-4">
+            <label class="block mb-2">Name</label>
+            <input type="text" class="w-full border rounded-lg p-2" required>
+          </div>
+          <div class="mb-4">
+            <label class="block mb-2">E-Mail</label>
+            <input type="email" class="w-full border rounded-lg p-2" required>
+          </div>
+          <div class="mb-4">
+            <label class="block mb-2">Nachricht</label>
+            <textarea class="w-full border rounded-lg p-2" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="bg-green-600 text-white px-6 py-3 rounded-xl hover:bg-green-700">Senden</button>
+        </form>
+        <div>
+          <p class="mb-4"><strong>Adresse:</strong> Musterstraße 1, 12345 Musterstadt</p>
+          <iframe class="w-full h-64 rounded-2xl shadow" src="https://maps.google.com/maps?q=Berlin&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-green-600 text-white text-center p-4">
+    <p>&copy; 2024 Kita Wilde Spatzen | <a href="#" class="underline">Impressum</a> | <a href="#" class="underline">Datenschutz</a></p>
+  </footer>
+</body>
+</html>
